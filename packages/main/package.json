@@ -1,6 +1,6 @@
 {
   "name": "@podman-desktop/main",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612070431-f70c2a5142d",
   "description": "main package (running Node.js part of the application)",
   "type": "module",
   "license": "Apache-2.0",
