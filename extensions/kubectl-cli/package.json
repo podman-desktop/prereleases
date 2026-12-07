@@ -3,7 +3,7 @@
   "name": "kubectl-cli",
   "displayName": "kubectl CLI",
   "description": "Install and update kubectl CLI Tools without leaving Podman Desktop",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612070504-88c6dcf4ad11",
   "icon": "icon.png",
   "publisher": "podman-desktop",
   "license": "Apache-2.0",
