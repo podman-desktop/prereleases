@@ -1,6 +1,6 @@
 {
   "name": "renderer",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612101226-dd9b4dcf72a6",
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
