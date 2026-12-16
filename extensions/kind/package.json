@@ -3,7 +3,7 @@
   "name": "kind",
   "displayName": "Kind",
   "description": "Integration for Kind: run local Kubernetes clusters using container “nodes”",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612161823-f7b80d67b0bf",
   "icon": "icon.png",
   "publisher": "podman-desktop",
   "license": "Apache-2.0",
