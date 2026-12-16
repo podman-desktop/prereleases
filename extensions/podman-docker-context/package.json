@@ -3,7 +3,7 @@
   "name": "podman-docker-context",
   "displayName": "Podman Docker Context",
   "description": "Synchronize Docker Contexts with Podman",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612161805-b36df70e3486",
   "icon": "icon.png",
   "publisher": "podman-desktop",
   "license": "Apache-2.0",
