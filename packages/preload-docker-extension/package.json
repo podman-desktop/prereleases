@@ -1,6 +1,6 @@
 {
   "name": "@podman-desktop/preload-docker-extension",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612181424-30a1ea78f389",
   "type": "module",
   "license": "Apache-2.0",
   "files": [
