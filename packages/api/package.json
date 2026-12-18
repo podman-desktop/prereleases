@@ -1,6 +1,6 @@
 {
   "name": "@desktop-framework/api",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612181456-9edce0186209",
   "description": "API to be consumed by main/renderer/preload packages",
   "type": "module",
   "license": "Apache-2.0",
