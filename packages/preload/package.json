@@ -1,6 +1,6 @@
 {
   "name": "@podman-desktop/preload",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612181749-4ac90a5dae92",
   "type": "module",
   "license": "Apache-2.0",
   "files": [
