@@ -1,6 +1,6 @@
 {
   "name": "@podman-desktop/api",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612180955-025f28fd8b00",
   "description": "API for Podman Desktop extensions",
   "repository": "https://github.com/podman-desktop/podman-desktop",
   "publishConfig": {
