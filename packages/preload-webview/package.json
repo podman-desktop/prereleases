@@ -1,6 +1,6 @@
 {
   "name": "preload-webview",
-  "version": "1.32.0-next",
+  "version": "1.32.0-next.202612210500-c860ff01b311",
   "license": "apache-2.0",
   "type": "module",
   "private": true,
